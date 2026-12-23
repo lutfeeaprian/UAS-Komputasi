@@ -1,0 +1,6 @@
+Generic Warning: In vtkPolyhedron.cxx, line 1766
+A cell with a non-manifold triangulation has been encountered. This cell cannot be contoured.
+
+Generic Warning: In vtkPolyhedron.cxx, line 1766
+A cell with a non-manifold triangulation has been encountered. This cell cannot be contoured.
+
